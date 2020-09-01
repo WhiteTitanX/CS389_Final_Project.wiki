@@ -1,6 +1,6 @@
 # (app name)
 ## Team
-* Aleksandrs Ceremisinovs: ac25249n@pace.edu
+* Alex Ceremisinovs: ac25249n@pace.edu
 * Aleksandr Gallagher: ag11412p@pace.edu
 * Bryan Johnsen: bj90842p@pace.edu
 * Vincent Vitale: vv94415p@pace.edu
